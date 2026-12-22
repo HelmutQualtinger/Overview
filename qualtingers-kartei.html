@@ -365,6 +365,14 @@
     position:absolute; inset:0; width:100%; height:100%;
     object-fit:cover; display:block;
   }
+  .card-icon:has(img){z-index:2; cursor:zoom-in;}
+  .thumb-zoom{
+    position:fixed; z-index:200; pointer-events:none;
+    width:min(420px,80vw); height:auto; display:block;
+    border:1px solid var(--bronze); background:var(--card);
+    opacity:0; transition:opacity .15s ease;
+  }
+  .thumb-zoom.show{opacity:1;}
   .go{
     position:absolute; top:12px; right:14px;
     font-size:15px; color:var(--bronze);
@@ -845,7 +853,7 @@
 <header class="hero" id="top">
   <canvas id="pendulumCanvas" aria-hidden="true"></canvas>
   <div class="hero-inner">
-    <p class="kicker" data-i18n="heroKicker">64 Projekte. Ein Profil. Live auf GitHub Pages.</p>
+    <p class="kicker" data-i18n="heroKicker">66 Projekte. Ein Profil. Live auf GitHub Pages.</p>
     <h1 class="title">Qualtingers Kartei</h1>
     <div class="city-arms">
       <img src="img/wappen-wien.svg" alt="Wappen von Wien" title="Wien">
@@ -863,9 +871,9 @@
     </div>
     <div class="hero-stats">
       <div><b>142</b><span data-i18n="statRepos">Repositories</span></div>
-      <div><b>70</b><span data-i18n="statLive">mit Pages live</span></div>
+      <div><b>72</b><span data-i18n="statLive">mit Pages live</span></div>
       <div><b>9</b><span data-i18n="statRubriken">Rubriken</span></div>
-      <div><b>18.12.26</b><span data-i18n="statStand">Stand</span></div>
+      <div><b>22.12.26</b><span data-i18n="statStand">Stand</span></div>
     </div>
   </div>
 </header>
@@ -1102,9 +1110,15 @@
         <div class="section-head">
           <p class="eyebrow"><span class="icon-badge"><svg viewBox="0 0 24 24"><use href="#i-atom"/></svg></span><span data-i18n="sectionPhysikEyebrow">Physik, Geometrie &amp; Chaos</span></p>
           <h2 data-i18n="sectionPhysikH2">Wo die Ordnung kippt.</h2>
-          <span class="count" data-i18n="sectionPhysikCount">13 Projekte</span>
+          <span class="count" data-i18n="sectionPhysikCount">14 Projekte</span>
         </div>
         <div class="grid">
+          <div class="card">
+            <div class="card-top"><span class="card-icon"><img src="https://helmutqualtinger.github.io/MicbBeam/preview.jpg" alt="" loading="lazy" onerror="this.remove()"><svg viewBox="0 0 24 24"><use href="#i-mic"/></svg></span><span class="go">↗</span></div>
+            <h3><a class="card-link" href="https://helmutqualtinger.github.io/MicbBeam/" target="_blank" rel="noopener">MicbBeam</a></h3>
+            <p data-i18n="cardMicbBeam">Simulation eines Arrays aus vier Mikrofonen: Laufzeitdifferenz-Hyperbeln, Ortung der Schallquelle mit Unsicherheitsbereich, Dämpfungskarte und Mehrkanal-Oszilloskop.</p>
+            <div class="card-foot"><span><span class="lang-dot"></span>HTML</span><span class="foot-r"><a class="gh" href="https://github.com/HelmutQualtinger/MicbBeam" target="_blank" rel="noopener" aria-label="MicbBeam auf GitHub" title="Quellcode auf GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg></a><span>Dez 2026</span></span></div>
+          </div>
           <div class="card">
             <div class="card-top"><span class="card-icon"><img src="https://www.bekerh.ddns.net/lasilla-preview.jpg" alt="" loading="lazy" onerror="this.remove()"><svg viewBox="0 0 24 24"><use href="#i-sun"/></svg></span><span class="go">↗</span></div>
             <h3><a class="card-link" href="https://helmutqualtinger.github.io/LaSilla/" target="_blank" rel="noopener">La Silla</a></h3>
@@ -1336,9 +1350,15 @@
         <div class="section-head">
           <p class="eyebrow"><span class="icon-badge"><svg viewBox="0 0 24 24"><use href="#i-bike"/></svg></span><span data-i18n="navErgometer">Ergometer-Routen</span></p>
           <h2 data-i18n="sectionErgometerH2">Strampeln, ohne wegzufahren.</h2>
-          <span class="count" data-i18n="sectionErgometerCount">4 Projekte</span>
+          <span class="count" data-i18n="sectionErgometerCount">5 Projekte</span>
         </div>
         <div class="grid">
+          <div class="card">
+            <div class="card-top"><span class="card-icon"><img src="https://helmutqualtinger.github.io/manhattan-3d/og-image.jpg" alt="" loading="lazy" onerror="this.remove()"><svg viewBox="0 0 24 24"><use href="#i-bike"/></svg></span><span class="go">↗</span></div>
+            <h3><a class="card-link" href="https://helmutqualtinger.github.io/manhattan-3d/" target="_blank" rel="noopener">manhattan-3d</a></h3>
+            <p data-i18n="cardManhattan">Stilisiertes 3D-Modell von Manhattan mit echten Gebäudegrundrissen, Gelände, Wahrzeichen, Verkehr, Gehmodus und astronomischem Nachthimmel.</p>
+            <div class="card-foot"><span><span class="lang-dot"></span>HTML</span><span class="foot-r"><a class="gh" href="https://github.com/HelmutQualtinger/manhattan-3d" target="_blank" rel="noopener" aria-label="manhattan-3d auf GitHub" title="Quellcode auf GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-github"/></svg></a><span>Dez 2026</span></span></div>
+          </div>
           <div class="card">
             <div class="card-top"><span class="card-icon"><img src="https://helmutqualtinger.github.io/roma/docs/preview.jpg" alt="" loading="lazy" onerror="this.remove()"><svg viewBox="0 0 24 24"><use href="#i-bike"/></svg></span><span class="go">↗</span></div>
             <h3><a class="card-link" href="https://helmutqualtinger.github.io/roma/" target="_blank" rel="noopener">Roma</a></h3>
@@ -1541,16 +1561,18 @@
       ariaThemeLight:"Helles Design", ariaThemeDark:"Dunkles Design", ariaThemeSystem:"Systemeinstellung",
       navHommagen:"Hommagen", navPhysik:"Physik & Chaos", navKarten:"Karten & Daten", navSpiele:"Spiele", navWerkzeuge:"Werkzeuge", navWebcams:"Webcams",
       sheetHommagen:"Hommagen & Porträts", sheetSpiele:"Spiele & Rätsel", sheetWerkzeuge:"Werkzeuge & Lernen",
-      heroKicker:"64 Projekte. Ein Profil. Live auf GitHub Pages.",
+      heroKicker:"66 Projekte. Ein Profil. Live auf GitHub Pages.",
       heroLede:"Interaktive Fundstücke zwischen Kabarett, Chaostheorie und Kartografie — jedes einzeln veröffentlicht von <strong>@HelmutQualtinger</strong>. Die Wirbelspur im Hintergrund ist kein Muster, sondern ein echtes Doppelpendel in Echtzeit.",
       heroCtaPrimary:"Kartei durchsehen",
       heroCtaSecondary:'Profil auf GitHub <span class="chev">›</span>',
       statRepos:"Repositories", statLive:"mit Pages live", statRubriken:"Rubriken", statStand:"Stand",
       sectionHommagenH2:"Die Stimmen, die bleiben.", sectionHommagenCount:"6 Projekte",
-      sectionPhysikEyebrow:"Physik, Geometrie & Chaos", sectionPhysikH2:"Wo die Ordnung kippt.", sectionPhysikCount:"13 Projekte",
+      sectionPhysikEyebrow:"Physik, Geometrie & Chaos", sectionPhysikH2:"Wo die Ordnung kippt.", sectionPhysikCount:"14 Projekte",
       sectionKartenH2:"Die Welt, in Kacheln gelesen.", sectionKartenCount:"8 Projekte",
       sectionSpieleH2:"Gebaut, um mitzuspielen.", sectionSpieleCount:"14 Projekte",
-      navErgometer:"Ergometer-Routen", sectionErgometerH2:"Strampeln, ohne wegzufahren.", sectionErgometerCount:"4 Projekte",
+      navErgometer:"Ergometer-Routen", sectionErgometerH2:"Strampeln, ohne wegzufahren.", sectionErgometerCount:"5 Projekte",
+      cardManhattan:"Stilisiertes 3D-Modell von Manhattan mit echten Gebäudegrundrissen, Gelände, Wahrzeichen, Verkehr, Gehmodus und astronomischem Nachthimmel.",
+      cardMicbBeam:"Simulation eines Arrays aus vier Mikrofonen: Laufzeitdifferenz-Hyperbeln, Ortung der Schallquelle mit Unsicherheitsbereich, Dämpfungskarte und Mehrkanal-Oszilloskop.",
       cardRoma:"3 × 3 km Rom rund um das Kolosseum als 3D-Modell, mit Radfahrt, Steigung, Leistung, Höhenprofil und Nachtmodus.",
       cardCircuitusEur:"3D-Radrennen durch das römische Viertel EUR, per Bluetooth-Ergometer steuerbar, mit Colosseo Quadrato und Nachtmodus.",
       cardDonauinsel:"3D-Radrennen über die gesamte Donauinsel in Wien, per Bluetooth-Ergometer steuerbar, mit Nachtmodus und echtem Sternhimmel.",
@@ -1634,16 +1656,18 @@
       ariaThemeLight:"Light mode", ariaThemeDark:"Dark mode", ariaThemeSystem:"System setting",
       navHommagen:"Tributes", navPhysik:"Physics & Chaos", navKarten:"Maps & Data", navSpiele:"Games", navWerkzeuge:"Tools", navWebcams:"Webcams",
       sheetHommagen:"Tributes & Portraits", sheetSpiele:"Games & Puzzles", sheetWerkzeuge:"Tools & Learning",
-      heroKicker:"64 projects. One profile. Live on GitHub Pages.",
+      heroKicker:"66 projects. One profile. Live on GitHub Pages.",
       heroLede:"Interactive finds between cabaret, chaos theory and cartography — each individually published by <strong>@HelmutQualtinger</strong>. The swirling trail in the background isn't a pattern, it's a real double pendulum in real time.",
       heroCtaPrimary:"Browse the collection",
       heroCtaSecondary:'GitHub profile <span class="chev">›</span>',
       statRepos:"Repositories", statLive:"live with Pages", statRubriken:"Categories", statStand:"As of",
       sectionHommagenH2:"The voices that remain.", sectionHommagenCount:"6 projects",
-      sectionPhysikEyebrow:"Physics, Geometry & Chaos", sectionPhysikH2:"Where order tips over.", sectionPhysikCount:"13 projects",
+      sectionPhysikEyebrow:"Physics, Geometry & Chaos", sectionPhysikH2:"Where order tips over.", sectionPhysikCount:"14 projects",
       sectionKartenH2:"The world, read in tiles.", sectionKartenCount:"8 projects",
       sectionSpieleH2:"Built to be played.", sectionSpieleCount:"14 projects",
-      navErgometer:"Ergometer Routes", sectionErgometerH2:"Pedal without leaving home.", sectionErgometerCount:"4 projects",
+      navErgometer:"Ergometer Routes", sectionErgometerH2:"Pedal without leaving home.", sectionErgometerCount:"5 projects",
+      cardManhattan:"Stylised 3D model of Manhattan with real building footprints, terrain, landmarks, traffic, a walk mode and an astronomical night sky.",
+      cardMicbBeam:"Simulation of a four-microphone array: time-difference hyperbolas, sound source localisation with an uncertainty area, attenuation map and a multichannel scope.",
       cardRoma:"3 × 3 km of Rome around the Colosseum as a 3D model, with a bike ride, gradient, power, elevation profile and night mode.",
       cardCircuitusEur:"3D bike race through Rome’s EUR district, controlled by a Bluetooth ergometer, with the Colosseo Quadrato and night mode.",
       cardDonauinsel:"3D bike race across the whole Danube Island in Vienna, controlled by a Bluetooth ergometer, with night mode and a real starry sky.",
@@ -1727,16 +1751,18 @@
       ariaThemeLight:"Modalità chiara", ariaThemeDark:"Modalità scura", ariaThemeSystem:"Impostazione di sistema",
       navHommagen:"Omaggi", navPhysik:"Fisica & Caos", navKarten:"Mappe & Dati", navSpiele:"Giochi", navWerkzeuge:"Strumenti", navWebcams:"Webcam",
       sheetHommagen:"Omaggi & Ritratti", sheetSpiele:"Giochi & Rompicapi", sheetWerkzeuge:"Strumenti & Apprendimento",
-      heroKicker:"64 progetti. Un profilo. Live su GitHub Pages.",
+      heroKicker:"66 progetti. Un profilo. Live su GitHub Pages.",
       heroLede:"Trovate interattive tra cabaret, teoria del caos e cartografia — ciascuna pubblicata singolarmente da <strong>@HelmutQualtinger</strong>. La traccia vorticosa sullo sfondo non è un motivo grafico, ma un vero pendolo doppio in tempo reale.",
       heroCtaPrimary:"Sfoglia la raccolta",
       heroCtaSecondary:'Profilo su GitHub <span class="chev">›</span>',
       statRepos:"Repository", statLive:"live con Pages", statRubriken:"Categorie", statStand:"Aggiornato al",
       sectionHommagenH2:"Le voci che restano.", sectionHommagenCount:"6 progetti",
-      sectionPhysikEyebrow:"Fisica, Geometria & Caos", sectionPhysikH2:"Dove l'ordine si ribalta.", sectionPhysikCount:"13 progetti",
+      sectionPhysikEyebrow:"Fisica, Geometria & Caos", sectionPhysikH2:"Dove l'ordine si ribalta.", sectionPhysikCount:"14 progetti",
       sectionKartenH2:"Il mondo, letto a tessere.", sectionKartenCount:"8 progetti",
       sectionSpieleH2:"Costruiti per giocarci.", sectionSpieleCount:"14 progetti",
-      navErgometer:"Percorsi sull’ergometro", sectionErgometerH2:"Pedalare senza uscire di casa.", sectionErgometerCount:"4 progetti",
+      navErgometer:"Percorsi sull’ergometro", sectionErgometerH2:"Pedalare senza uscire di casa.", sectionErgometerCount:"5 progetti",
+      cardManhattan:"Modello 3D stilizzato di Manhattan con veri ingombri degli edifici, terreno, monumenti, traffico, modalità a piedi e cielo notturno astronomico.",
+      cardMicbBeam:"Simulazione di un array di quattro microfoni: iperboli delle differenze di tempo, localizzazione della sorgente con area di incertezza, mappa di attenuazione e oscilloscopio multicanale.",
       cardRoma:"3 × 3 km di Roma attorno al Colosseo in 3D, con giro in bici, pendenza, potenza, profilo altimetrico e modalità notte.",
       cardCircuitusEur:"Gara ciclistica 3D nel quartiere EUR di Roma, controllata da un cicloergometro Bluetooth, con il Colosseo Quadrato e modalità notte.",
       cardDonauinsel:"Gara ciclistica 3D su tutta l’Isola del Danubio a Vienna, controllata da un cicloergometro Bluetooth, con modalità notte e cielo stellato reale.",
@@ -1873,5 +1899,35 @@
 </script>
 <script data-goatcounter="https://helmutqualtinger.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script>
+/* ---------- Thumbnail-Vorschau beim Überfahren ---------- */
+(function(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var z = document.createElement('img');
+  z.className = 'thumb-zoom'; z.alt = '';
+  document.body.appendChild(z);
+  function place(icon){
+    var r = icon.getBoundingClientRect(), w = z.offsetWidth, h = z.offsetHeight, m = 12;
+    var x = r.right + m; if(x + w > innerWidth - m) x = r.left - w - m; if(x < m) x = m;
+    var y = r.top; if(y + h > innerHeight - m) y = innerHeight - h - m; if(y < m) y = m;
+    z.style.left = x + 'px'; z.style.top = y + 'px';
+  }
+  document.querySelectorAll('.card-icon').forEach(function(icon){
+    var img = icon.querySelector('img');
+    if(!img) return;
+    icon.addEventListener('mouseenter', function(){
+      z.onload = function(){ place(icon); };
+      z.src = img.currentSrc || img.src;
+      if(z.complete) place(icon);
+      z.classList.add('show');
+    });
+    icon.addEventListener('mouseleave', function(){ z.classList.remove('show'); });
+    icon.addEventListener('click', function(){
+      var link = icon.closest('.card').querySelector('.card-link');
+      if(link) link.click();
+    });
+  });
+})();
+</script>
 </body>
 </html>
